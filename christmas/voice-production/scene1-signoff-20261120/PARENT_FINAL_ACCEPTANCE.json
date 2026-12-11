@@ -1,0 +1,377 @@
+{
+  "date": "2026-11-20",
+  "sourceSHA256": "82fb5b508b43d260afcfff5f670af29e70863793088006cfc79e9928ee1f6ee2",
+  "approvedCount": 28,
+  "scope": "23新Rosie＋1既有Rosie鼓勵＋1麋鹿＋3Santa E原音；發音、聲線、語氣、音量全通過",
+  "assets": [
+    {
+      "id": "rosie-01-normal",
+      "text": "Hi, Stephanie! I'm Rosie!",
+      "file": "voice-production/rosie-approved-batch-20261120/audio/rosie-01-normal.wav",
+      "sha256": "16d5d26bd54344275074c8770ec57a6e9fc1ab015332dc3305944e92134133ca",
+      "parentApproved": true,
+      "criteria": {
+        "聲線": true,
+        "發音": true,
+        "語氣": true,
+        "音量": true
+      }
+    },
+    {
+      "id": "rosie-02-normal",
+      "text": "Oh! Who is sleeping?",
+      "file": "voice-production/rosie-approved-batch-20261120/audio/rosie-02-normal.wav",
+      "sha256": "dba52b7d1539099bf350da9af25a4cb467d26ac2df57af502b3a6a62fadf222e",
+      "parentApproved": true,
+      "criteria": {
+        "聲線": true,
+        "發音": true,
+        "語氣": true,
+        "音量": true
+      }
+    },
+    {
+      "id": "rosie-03-normal",
+      "text": "Let's wake him up!",
+      "file": "voice-production/rosie-approved-batch-20261120/audio/rosie-03-normal.wav",
+      "sha256": "129d5dd6f214172cf61f70d663260cdc9414d83fd5a084035acc945dbda2005f",
+      "parentApproved": true,
+      "criteria": {
+        "聲線": true,
+        "發音": true,
+        "語氣": true,
+        "音量": true
+      }
+    },
+    {
+      "id": "rosie-04-normal",
+      "text": "Look! Who is in the house?",
+      "file": "voice-production/rosie-approved-batch-20261120/audio/rosie-04-normal.wav",
+      "sha256": "3695f57103bebf4d07b2356e3f6ac5ea4a39723465ea1aea9d439ceeaff77b54",
+      "parentApproved": true,
+      "criteria": {
+        "聲線": true,
+        "發音": true,
+        "語氣": true,
+        "音量": true
+      }
+    },
+    {
+      "id": "rosie-05-normal",
+      "text": "Say hello!",
+      "file": "voice-production/rosie-approved-batch-20261120/audio/rosie-05-normal.wav",
+      "sha256": "3163bc9c1f6a7c4d09d712acc9aa9d3a854c558f4e2a88358f7501ff6e76208c",
+      "parentApproved": true,
+      "criteria": {
+        "聲線": true,
+        "發音": true,
+        "語氣": true,
+        "音量": true
+      }
+    },
+    {
+      "id": "rosie-06-normal",
+      "text": "reindeer",
+      "file": "voice-production/rosie-approved-batch-20261120/audio/rosie-06-normal.wav",
+      "sha256": "2c50fa2297f07493cfadf258ea510ad9955d5d92708489cd83f66893e0901d35",
+      "parentApproved": true,
+      "criteria": {
+        "聲線": true,
+        "發音": true,
+        "語氣": true,
+        "音量": true
+      }
+    },
+    {
+      "id": "rosie-06-slow",
+      "text": "reindeer",
+      "file": "voice-production/rosie-approved-batch-20261120/audio/rosie-06-slow.wav",
+      "sha256": "9c8d9211b2d78ecd75e5e3e32c0ee1e5c4a9a7d1b55375ccb87b03b3fe761667",
+      "parentApproved": true,
+      "criteria": {
+        "聲線": true,
+        "發音": true,
+        "語氣": true,
+        "音量": true
+      }
+    },
+    {
+      "id": "rosie-07-normal",
+      "text": "Wake up, reindeer!",
+      "file": "voice-production/rosie-approved-batch-20261120/audio/rosie-07-normal.wav",
+      "sha256": "5a357a57bfad03eecd5093e50fd7393075b7ad7e61a90122be89153ae7434057",
+      "parentApproved": true,
+      "criteria": {
+        "聲線": true,
+        "發音": true,
+        "語氣": true,
+        "音量": true
+      }
+    },
+    {
+      "id": "rosie-07-slow",
+      "text": "Wake up, reindeer!",
+      "file": "voice-production/rosie-approved-batch-20261120/audio/rosie-07-slow.wav",
+      "sha256": "c7fe81551c1d01b318c083f6d8210e8308678632b655644a43455bc6dcbc0824",
+      "parentApproved": true,
+      "criteria": {
+        "聲線": true,
+        "發音": true,
+        "語氣": true,
+        "音量": true
+      }
+    },
+    {
+      "id": "rosie-08-normal",
+      "text": "Santa",
+      "file": "voice-production/rosie-approved-batch-20261120/audio/rosie-08-normal.wav",
+      "sha256": "97eeefe7f8950968c01fe147020d0adcaa89e793fcdf1299818e5542908a74d8",
+      "parentApproved": true,
+      "criteria": {
+        "聲線": true,
+        "發音": true,
+        "語氣": true,
+        "音量": true
+      }
+    },
+    {
+      "id": "rosie-08-slow",
+      "text": "Santa",
+      "file": "voice-production/rosie-approved-batch-20261120/audio/rosie-08-slow.wav",
+      "sha256": "0a98aa4b9481801f7e0cbb37508d8e8bc979c15e8f8b96675d1d92a7c8b9b5fc",
+      "parentApproved": true,
+      "criteria": {
+        "聲線": true,
+        "發音": true,
+        "語氣": true,
+        "音量": true
+      }
+    },
+    {
+      "id": "rosie-09-normal",
+      "text": "Hello, Santa!",
+      "file": "voice-production/rosie-approved-batch-20261120/audio/rosie-09-normal.wav",
+      "sha256": "c69ed38386b050680d6dbd8abee0d1849f14a2e55256269443eced6ffab9c57e",
+      "parentApproved": true,
+      "criteria": {
+        "聲線": true,
+        "發音": true,
+        "語氣": true,
+        "音量": true
+      }
+    },
+    {
+      "id": "rosie-09-slow",
+      "text": "Hello, Santa!",
+      "file": "voice-production/rosie-approved-batch-20261120/audio/rosie-09-slow.wav",
+      "sha256": "4c4b8704ea1d58fd17835cfd1523f22798d35837aa5075e2aaa49074f9fac35c",
+      "parentApproved": true,
+      "criteria": {
+        "聲線": true,
+        "發音": true,
+        "語氣": true,
+        "音量": true
+      }
+    },
+    {
+      "id": "rosie-10-normal",
+      "text": "Let's say it together!",
+      "file": "voice-production/rosie-approved-batch-20261120/audio/rosie-10-normal.wav",
+      "sha256": "018a0a6a648b54232c7407a896ae5261514e2f4cf53edf240f6f2c9ad61da4c2",
+      "parentApproved": true,
+      "criteria": {
+        "聲線": true,
+        "發音": true,
+        "語氣": true,
+        "音量": true
+      }
+    },
+    {
+      "id": "rosie-11-normal",
+      "text": "Listen again!",
+      "file": "voice-production/rosie-approved-batch-20261120/audio/rosie-11-normal.wav",
+      "sha256": "a1bdc8cd4cd4af8c751d09b668dc621d6a2151cfc09e20eaaf1a94a8bee26fdf",
+      "parentApproved": true,
+      "criteria": {
+        "聲線": true,
+        "發音": true,
+        "語氣": true,
+        "音量": true
+      }
+    },
+    {
+      "id": "rosie-13-normal",
+      "text": "Great job, Stephanie!",
+      "file": "voice-production/scene1-20261119-v1/audio/rosie-13-normal.wav",
+      "sha256": "f039e1182309a515b0237e629d52ecf7ea36dd38e9f1dfd931b7ba272832916f",
+      "parentApproved": true,
+      "criteria": {
+        "聲線": true,
+        "發音": true,
+        "語氣": true,
+        "音量": true
+      }
+    },
+    {
+      "id": "rosie-14-normal",
+      "text": "Wow!",
+      "file": "voice-production/rosie-approved-batch-20261120/audio/rosie-14-normal.wav",
+      "sha256": "a6fd5209acd10ff4a35fbdddbbab17243e880dff28d7628280cd40a34bd7c213",
+      "parentApproved": true,
+      "criteria": {
+        "聲線": true,
+        "發音": true,
+        "語氣": true,
+        "音量": true
+      }
+    },
+    {
+      "id": "rosie-15-normal",
+      "text": "You did it!",
+      "file": "voice-production/rosie-approved-batch-20261120/audio/rosie-15-normal.wav",
+      "sha256": "a3e34e46685ba52138a040b89d39135caeddb76f6e055ea22766d240692ef35c",
+      "parentApproved": true,
+      "criteria": {
+        "聲線": true,
+        "發音": true,
+        "語氣": true,
+        "音量": true
+      }
+    },
+    {
+      "id": "rosie-16-normal",
+      "text": "Yay, Stephanie!",
+      "file": "voice-production/rosie-approved-batch-20261120/audio/rosie-16-normal.wav",
+      "sha256": "d8ead5906c27d31d40ac31ab4756691d31283f2af9d79a0c87e475253f35ffe4",
+      "parentApproved": true,
+      "criteria": {
+        "聲線": true,
+        "發音": true,
+        "語氣": true,
+        "音量": true
+      }
+    },
+    {
+      "id": "rosie-17-normal",
+      "text": "So good!",
+      "file": "voice-production/rosie-approved-batch-20261120/audio/rosie-17-normal.wav",
+      "sha256": "015846d3f0244deef136b1e97aee4f6deba975192869ef4b66ac266f6b28d66e",
+      "parentApproved": true,
+      "criteria": {
+        "聲線": true,
+        "發音": true,
+        "語氣": true,
+        "音量": true
+      }
+    },
+    {
+      "id": "rosie-18-normal",
+      "text": "Wonderful!",
+      "file": "voice-production/rosie-approved-batch-20261120/audio/rosie-18-normal.wav",
+      "sha256": "c45273de6197218c02278acbd9412ed194e81ee0e0c0b713a6b0d7d5fa055d6f",
+      "parentApproved": true,
+      "criteria": {
+        "聲線": true,
+        "發音": true,
+        "語氣": true,
+        "音量": true
+      }
+    },
+    {
+      "id": "rosie-19-normal",
+      "text": "Super, Stephanie!",
+      "file": "voice-production/rosie-approved-batch-20261120/audio/rosie-19-normal.wav",
+      "sha256": "c236ffb8feec688eac9d807cf67b621375836e6a04e385a2ff630aae376d98d3",
+      "parentApproved": true,
+      "criteria": {
+        "聲線": true,
+        "發音": true,
+        "語氣": true,
+        "音量": true
+      }
+    },
+    {
+      "id": "rosie-20-normal",
+      "text": "Oops! Snow on Santa!",
+      "file": "voice-production/rosie-approved-batch-20261120/audio/rosie-20-normal.wav",
+      "sha256": "8018265987740d9f6356795e8bb7ada5b80176dc16c90872c86f566a06f04428",
+      "parentApproved": true,
+      "criteria": {
+        "聲線": true,
+        "發音": true,
+        "語氣": true,
+        "音量": true
+      }
+    },
+    {
+      "id": "rosie-21-normal",
+      "text": "You did it, Stephanie!",
+      "file": "voice-production/rosie-approved-batch-20261120/audio/rosie-21-normal.wav",
+      "sha256": "04f8304749126313e657efbdb77e5ee365290b10aa5fd50ef9fc5e0ac908e050",
+      "parentApproved": true,
+      "criteria": {
+        "聲線": true,
+        "發音": true,
+        "語氣": true,
+        "音量": true
+      }
+    },
+    {
+      "id": "deer-22-normal",
+      "text": "Good morning, Stephanie!",
+      "file": "voice-production/scene1-20261119-v1/audio/deer-22-normal.wav",
+      "sha256": "37f8ac816fd36bbfda4a9d2e23e0c68f7a2d4bdebcb4eaa359ad8a99986b7d28",
+      "parentApproved": true,
+      "criteria": {
+        "聲線": true,
+        "發音": true,
+        "語氣": true,
+        "音量": true
+      }
+    },
+    {
+      "id": "santa-23-normal",
+      "text": "Ho ho ho! Hello, Stephanie!",
+      "file": "voice-production/scene1-20261119-v1/audio/santa-23-normal.wav",
+      "sha256": "c8d2e21f18bb8aefbce8669ff06ccc99f62a2da3d6dae1f77cdbebcbffb2f54d",
+      "parentApproved": true,
+      "criteria": {
+        "聲線": true,
+        "發音": true,
+        "語氣": true,
+        "音量": true
+      }
+    },
+    {
+      "id": "santa-approved-snow",
+      "text": "Oops! Snow on Santa!",
+      "file": "voice-production/scene1-20261119-v1/audio/santa-approved-snow.wav",
+      "sha256": "9a5c29624624aec921b6a28eb47ebb47100ca88f2db5eb55cd40b70e96f74844",
+      "parentApproved": true,
+      "criteria": {
+        "聲線": true,
+        "發音": true,
+        "語氣": true,
+        "音量": true
+      }
+    },
+    {
+      "id": "santa-approved-merry",
+      "text": "Merry Christmas, Stephanie!",
+      "file": "voice-production/scene1-20261119-v1/audio/santa-approved-merry.wav",
+      "sha256": "0bb2b1a7aadb5e548043a6cfda476ca49ce4314b4580f847ec8c1c03558360ca",
+      "parentApproved": true,
+      "criteria": {
+        "聲線": true,
+        "發音": true,
+        "語氣": true,
+        "音量": true
+      }
+    }
+  ],
+  "pendingRequired": [
+    "santa-24-normal"
+  ],
+  "gameIntegrated": false,
+  "gainPolicy": "核准音量原樣保留，若另需處理僅新增副本並再驗收"
+}

@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head><base href="/rosie-picnic/christmas/">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fff8ee">
+  <title>Rosie's Christmas • My voice is magic!</title>
+  <link rel="stylesheet" href="style.css">
+<style>.topbar{display:none}#book-dialog{display:none!important}</style><style>.topbar{display:none!important}.sticker-fly{display:none!important}</style></head>
+<body>
+  <div class="shell">
+    <header class="topbar">
+      <a class="brand" href="#" id="brand"><span class="brand-mark">R</span><span>Rosie’s <strong>Christmas</strong></span></a>
+      <button class="book-toggle" id="book-toggle">📖 My Christmas Book <span id="book-count">0 / 16</span></button>
+    </header>
+    <main id="app"></main>
+    <footer class="site-footer" lang="zh-Hant">不儲存姓名、答案或錄音 · 貼紙只記在這台瀏覽器</footer>
+  </div>
+
+  <dialog id="book-dialog" aria-labelledby="book-title">
+    <div class="dialog-heading">
+      <h2 id="book-title">📖 My Christmas Book</h2>
+      <button id="close-book" class="big-round" aria-label="Close">✖</button>
+    </div>
+    <div id="book-items" class="book-items"></div>
+    <div class="book-foot" lang="zh-Hant">
+      <p>點貼紙會先念單字，再念句子。貼紙只記在這台瀏覽器，不儲存姓名、答案或錄音。</p>
+      <button id="clear-book" class="quiet">清空貼紙重新收集</button>
+      <span id="reset-confirm" hidden>確定要清空嗎？ <button id="confirm-reset" class="quiet">確定清空</button> <button id="cancel-reset" class="quiet">保留貼紙</button></span>
+    </div>
+  </dialog>
+
+  <!-- 載入順序：資料 → 圖案 → 聲音 → 聽與說 → 各場景 → 主程式 -->
+  <script src="scenes.js"></script>
+  <script src="art.js"></script>
+  <script src="sound.js"></script>
+  <script src="voice-manifest.js"></script>
+  <script src="mic-detector.js"></script>
+  <script src="voice.js"></script><script src="release-20261211/mic-init-guard.js"></script>
+  <script src="scene1.js"></script>
+  <script src="rosie-markup.js"></script>
+  <script src="rosie.js"></script>
+  <script>if(new URLSearchParams(location.search).get("simulation")==="1"){Xmas.Voice.initMic=async()=>"denied";}</script><script src="release-20261211/scene1/app.js"></script>
+</body>
+</html>
+

@@ -1,0 +1,25 @@
+/* 2026-12-11 Claude：正式版畫面整理。
+   第二、三關原本是測試頁（上方有測試說明、測試按鈕、事件紀錄），這裡把孩子用不到的東西藏起來，
+   只留下：英文句子、動畫舞台、開始按鈕，以及下方家長區（再聽一次、家長協助、麥克風狀態）。 */
+body{background:#fff8ee}
+main>p:first-of-type,header,.badge,.heading,nav button:not(#start),
+#demo-slow,#demo-done,#listen,#prompt-done,#next,#simulate,#complete,#skip,#open,#normal,#slow,
+#phase,#reward,#mic-icon,main>details,label[for],label:has(#use-mic),#home-panel{display:none!important}
+
+/* 開始按鈕：孩子不用識字也能按 */
+#start,#mic-start{display:block;margin:10px auto 14px;font-size:24px;font-weight:800;padding:16px 40px;border-radius:999px;
+  border:4px solid #fff;background:#1f9d55;color:#fff;box-shadow:0 6px 0 #137a40,0 10px 22px rgba(0,0,0,.18);cursor:pointer}
+#start:disabled,#mic-start:disabled{display:none!important}
+
+/* 英文句子：大字置中 */
+.sentence,.lesson{text-align:center;background:#fff;border-radius:22px;padding:10px 14px;margin:10px 0;box-shadow:0 4px 0 rgba(0,0,0,.06)}
+#sentence{font-size:clamp(28px,4.2vw,46px);font-weight:900;color:#c62f3e;margin:4px 0;letter-spacing:.5px}
+#instruction,#hint{font-size:18px;color:#5b6b63;min-height:26px}
+
+/* 家長區：跟第一關一樣放在下方 */
+.actions{display:flex;justify-content:center;flex-wrap:wrap;gap:12px;margin:12px 0}
+#demo-normal,#relisten,#help{font-size:18px;font-weight:700;padding:12px 22px;border-radius:16px;min-height:56px;
+  font-family:"Microsoft JhengHei","PingFang TC",system-ui,sans-serif}
+#help{border:2px solid #1f9d55;background:#e9f8ef}
+#demo-normal,#relisten{border:2px solid #f0e2d2;background:#fff}
+#mic-status{text-align:center;font-size:14px;color:#7a6d80;margin:6px 0}
